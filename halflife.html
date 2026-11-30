@@ -4,36 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fill Half-Life | Sargent Beach Nourishment Project</title>
-<meta name="description" content="CVEN 465 Fall 2026 term project: beach nourishment and breakwater design for Sargent Beach, Matagorda County, Texas.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="site.css">
-<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]},svg:{fontCache:"global"}};</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]},svg:{fontCache:"global"}};</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
 </head>
 <body>
-<header class="band"><div class="band-in"><p class="proj"><a href="index.html">Sargent Beach Nourishment Project</a></p><span class="meta">CVEN 465 · Fall 2026 · James Haddad &amp; Chad Cordova</span></div></header><div class="shell"><nav class="toc" aria-label="Sections"><ol><li><a href="index.html">Introduction</a></li><li><a href="community.html">Residential Attitude</a></li><li><a href="problem.html">Problem Identification</a></li><li><a href="conditions.html">Conditions at the Site</a></li><li><a href="halflife.html" aria-current=page>Fill Half-Life</a></li><li><a href="volume.html">Fill Volume</a></li><li><a href="design.html">Extending the Half-Life</a></li><li><a href="discussion.html">Discussion</a></li><li><a href="references.html">References</a></li></ol></nav><main>
+<header class="band"><div class="band-in"><p class="proj"><a href="index.html">Sargent Beach Nourishment Project</a></p><p class="meta">CVEN 465, Fall 2026 · James Haddad and Chad Cordova</p></div></header>
+<div class="shell"><nav class="toc" aria-label="Sections"><ol><li><a href="index.html">Introduction</a></li><li><a href="community.html">Residential Attitude</a></li><li><a href="problem.html">Problem Identification</a></li><li><a href="conditions.html">Conditions at the Site</a></li><li><a href="halflife.html" aria-current=page>Fill Half-Life</a></li><li><a href="volume.html">Fill Volume</a></li><li><a href="design.html">Extending the Half-Life</a></li><li><a href="discussion.html">Discussion</a></li><li><a href="references.html">References</a></li></ol></nav><main>
 <h1>Fill Half-Life</h1>
-<p>We treated the fill as a rectangular planform 2a = 8.9 km long and used the Pelnard-Considère solution for how a fill spreads along the shore [20]. The spreading rate is set by the diffusivity:</p>
+<p>We treated the fill as a rectangle 2a = 8.9 km long and used the Pelnard-Considère solution from class [10, 11]. The longshore diffusivity is</p>
 \[ \varepsilon = \frac{K H_b^{2}\, C_{gb}}{8}\left(\frac{1}{s-1}\right)\left(\frac{1}{1-n}\right)\left(\frac{1}{B+d_c}\right), \qquad C_{gb} = \sqrt{\frac{g H_b}{\kappa}} \]
-<h2>Inputs</h2>
-<ul>
-  <li>K = 0.77, κ = 0.78, n = 0.4</li>
-  <li>H<sub>b</sub> = 0.9017 m (average breaking height from <a href="conditions.html">Conditions at the Site</a>)</li>
-  <li>s = ρ<sub>s</sub>/ρ = 2650/1025 = 2.585</li>
-  <li>B = 1.5 m, d<sub>c</sub> = 4.54 m, a = 4,450 m</li>
-</ul>
-<h2>Calculation</h2>
+<p>with K = 0.77, κ = 0.78, n = 0.4, s = 2650/1025 = 2.585, B = 1.5 m, d<sub>c</sub> = 4.54 m, a = 4,450 m and the average H<sub>b</sub> = 0.9017 m:</p>
 \[ C_{gb} = \sqrt{\frac{9.81\,(0.9017)}{0.78}} = 3.368\ \text{m/s} \]
 \[ \varepsilon = \frac{0.77\,(0.9017)^2\,(3.368)}{8}\left(\frac{1}{1.585}\right)\left(\frac{1}{0.6}\right)\left(\frac{1}{6.04}\right) = 0.04587\ \text{m}^2/\text{s} \]
-<p>The proportion of the fill still in the placement area at time t is approximately</p>
-\[ P(t) = 1 - \frac{\sqrt{\varepsilon t}}{a\sqrt{\pi}} \qquad (P \ge 0.5) \]
-<p>Setting P = 0.5 and solving for t gives the half-life:</p>
+<p>The fraction of fill left in the placement area is approximately P(t) = 1 − √(εt)/(a√π). Setting P = 0.5 and solving for t:</p>
 \[ t_{50} = \frac{\pi a^2 (1-P)^2}{\varepsilon} = \frac{\pi\,(4450)^2\,(0.5)^2}{0.04587} = 3.391\times10^{8}\ \text{s} \]
-<div class="callout"><p><b>Fill half-life: t<sub>50</sub> = 10.7 years.</b></p></div>
-<h2>Limitations</h2>
-<ul>
-  <li>This solution only spreads the fill along the shore. It does not include the 20 to 30 ft/yr background erosion at Sargent or sand lost offshore in storms, so the useful life of the fill will be shorter.</li>
-  <li>The half-life is inversely proportional to K, so the uncertainty in K carries straight into t<sub>50</sub>.</li>
-</ul>
-<div class="pager"><a href="conditions.html"><span>Previous</span><b>Conditions at the Site</b></a><a class="next" href="volume.html"><span>Next</span><b>Fill Volume</b></a></div></main></div>
+<p class="result">Fill half-life: t<sub>50</sub> = 10.7 years.</p>
+<p>This only covers the fill spreading along the shore. It doesn't include the background erosion at Sargent or sand lost offshore during storms, so the fill will actually last less than this.</p>
+<div class="pager"><a href="conditions.html">&larr; Conditions at the Site</a><a href="volume.html">Fill Volume &rarr;</a></div></main></div>
 </body>
 </html>

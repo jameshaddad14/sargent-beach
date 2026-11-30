@@ -4,31 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Problem Identification | Sargent Beach Nourishment Project</title>
-<meta name="description" content="CVEN 465 Fall 2026 term project: beach nourishment and breakwater design for Sargent Beach, Matagorda County, Texas.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="site.css">
-<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]},svg:{fontCache:"global"}};</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
 </head>
 <body>
-<header class="band"><div class="band-in"><p class="proj"><a href="index.html">Sargent Beach Nourishment Project</a></p><span class="meta">CVEN 465 · Fall 2026 · James Haddad &amp; Chad Cordova</span></div></header><div class="shell"><nav class="toc" aria-label="Sections"><ol><li><a href="index.html">Introduction</a></li><li><a href="community.html">Residential Attitude</a></li><li><a href="problem.html" aria-current=page>Problem Identification</a></li><li><a href="conditions.html">Conditions at the Site</a></li><li><a href="halflife.html">Fill Half-Life</a></li><li><a href="volume.html">Fill Volume</a></li><li><a href="design.html">Extending the Half-Life</a></li><li><a href="discussion.html">Discussion</a></li><li><a href="references.html">References</a></li></ol></nav><main>
+<header class="band"><div class="band-in"><p class="proj"><a href="index.html">Sargent Beach Nourishment Project</a></p><p class="meta">CVEN 465, Fall 2026 · James Haddad and Chad Cordova</p></div></header>
+<div class="shell"><nav class="toc" aria-label="Sections"><ol><li><a href="index.html">Introduction</a></li><li><a href="community.html">Residential Attitude</a></li><li><a href="problem.html" aria-current=page>Problem Identification</a></li><li><a href="conditions.html">Conditions at the Site</a></li><li><a href="halflife.html">Fill Half-Life</a></li><li><a href="volume.html">Fill Volume</a></li><li><a href="design.html">Extending the Half-Life</a></li><li><a href="discussion.html">Discussion</a></li><li><a href="references.html">References</a></li></ol></nav><main>
 <h1>Problem Identification</h1>
-<h2>Why the beach is eroding</h2>
-<ul>
-  <li><b>Thin sand over mud.</b> USACE describes the area as river floodplain muds and marsh covered by a thin layer of shelly gravel and fine sand [13]. Once the sand is gone, waves erode the mud directly.</li>
-  <li><b>Limited sand supply.</b> River diversions and other engineering changes in the region have cut off much of the natural sand supply to this beach [13].</li>
-  <li><b>High long-term erosion rates.</b> USACE measured about 25 ft/yr from 1943 to 1989 and 29 to 31 ft/yr from 1995 to 2000 [13]. The GLO reports 20 to 23 ft/yr east of FM 457 and about 43 ft/yr near Mitchell's Cut [1].</li>
-  <li><b>Storms.</b> Hurricanes Harvey (2017), Nicholas (2021) and Beryl (2024) all hit this area. They produced the three largest waves in our 2015 to 2025 wave record (see <a href="design.html">Extending the Half-Life</a>).</li>
-</ul>
+<h2>Erosion at Sargent Beach</h2>
+<p>Sargent Beach has one of the highest erosion rates on the Texas coast. The area is mostly river floodplain mud and marsh with only a thin layer of shelly sand on top, so once the sand is gone the waves cut straight into the mud [1]. USACE measured about 25 ft/yr of shoreline retreat from 1943 to 1989 and 29 to 31 ft/yr from 1995 to 2000 [1]. The GLO now reports 20 to 23 ft/yr east of FM 457 and about 43 ft/yr near Mitchell's Cut [6]. Hurricanes Harvey (2017), Nicholas (2021) and Beryl (2024) caused the three largest waves in our 2015 to 2025 wave record.</p>
+<p>USACE, the GLO and Matagorda County have started a separate project with five breakwaters and a terminal groin near Mitchell's Cut [7]. Our design is a concept for the full 8.9 km reach.</p>
 <h2>Extent of the beach fill</h2>
-<div class="tbl text"><table><thead><tr><th>Parameter</th><th>Value</th></tr></thead><tbody><tr><td>Start point</td><td>28.758712 N, 95.639556 W</td></tr><tr><td>End point</td><td>28.798758 N, 95.558774 W</td></tr><tr><td>Length</td><td>8.9 km</td></tr><tr><td>Shoreline bearing</td><td>60.5° (outward shore normal β = 150.5°)</td></tr><tr><td>Added beach width, W</td><td>70 m from the most seaward point of the existing shoreline</td></tr><tr><td>Berm height, B</td><td>1.5 m</td></tr></tbody></table></div>
-<h2>Native material</h2>
-<p>The native beach is fine sand and shell over cohesive mud. The USACE shoreline model for Sargent Beach used an effective median grain size of 0.20 mm, based on cores and grab samples collected in 1990 [13]. We used this value for the native sand. The equilibrium profile scale parameter is</p>
-\[ A_N = 0.21\,d_{50}^{0.48} = 0.21\,(0.20)^{0.48} = 0.0970\ \text{m}^{1/3} \]
-<h2>Fill material</h2>
-<p>The fill has to come from an offshore dredge pit. A 2024 survey for the GLO mapped possible sand sources offshore of Brazoria and Matagorda counties, mostly old buried river channels of the Colorado and Brazos. Six of them hold about 1.2 billion m³ of material, but the survey notes that usable sand may be 10% or less of that and that new samples are still needed [14].</p>
-<p>Since there is no measured grain size for a borrow area near Sargent, we estimated one. Offshore sand on the Texas coast is usually finer than beach sand. At Galveston, USACE measured 0.156 mm on the beach, 0.094 mm nearshore and 0.11 mm in the channel borrow source [15]. We assumed a fill grain size of 0.15 mm:</p>
-\[ A_F = 0.21\,(0.15)^{0.48} = 0.0845\ \text{m}^{1/3} \]
-<p>The fill sand is finer than the native sand (A<sub>F</sub> &lt; A<sub>N</sub>), so it will form a flatter profile and more of the fill volume will end up underwater. The <a href="volume.html">Fill Volume</a> page shows how much the volume depends on this assumption.</p>
-<div class="pager"><a href="community.html"><span>Previous</span><b>Residential Attitude</b></a><a class="next" href="conditions.html"><span>Next</span><b>Conditions at the Site</b></a></div></main></div>
+<div class="tbl text"><table><thead><tr><th>Parameter</th><th>Value</th></tr></thead><tbody><tr><td>Start point</td><td>28.7587 N, 95.6396 W</td></tr><tr><td>End point</td><td>28.7988 N, 95.5588 W</td></tr><tr><td>Length</td><td>8.9 km</td></tr><tr><td>Shoreline bearing</td><td>60.5° (shore normal points offshore at 150.5°)</td></tr><tr><td>Added beach width, W</td><td>70 m</td></tr><tr><td>Berm height, B</td><td>1.5 m</td></tr></tbody></table></div>
+<h2>Native and fill material</h2>
+<p><b>Native sand.</b> The USACE shoreline model for Sargent Beach used a median grain size of d<sub>50</sub> = 0.20 mm, based on cores and grab samples taken in 1990 [1]. We used this for the native beach.</p>
+<p><b>Fill sand.</b> The fill comes from an offshore dredge pit, and there is no measured grain size for a borrow area near Sargent, so we had to estimate it. Offshore sand on the Texas coast is usually finer than beach sand. Near Galveston, USACE measured 0.156 mm on the beach and 0.11 mm in the offshore borrow source [8]. We assumed d<sub>50</sub> = 0.15 mm for the fill. Because the fill is finer than the native sand, it will form a flatter profile and more of it will end up underwater (see <a href="volume.html">Fill Volume</a>).</p>
+<div class="pager"><a href="community.html">&larr; Residential Attitude</a><a href="conditions.html">Conditions at the Site &rarr;</a></div></main></div>
 </body>
 </html>
